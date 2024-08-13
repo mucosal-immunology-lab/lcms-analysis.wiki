@@ -13,7 +13,7 @@ The MS-DIAL software we recommend provides a pipeline for untargeted metabolomic
 ### Analysis workflow
 
 1. [Process raw LCMS data with MS-DIAL](./raw-data-processing)
-2. Perform automated quality control with `pmp`
+2. [Perform automated quality control with `pmp`](./pmp-preprocessing)
 3. Secondary feature annotation with HMDB/LipidMaps
 4. Manual curation of annotated spectra
 5. Downstream analysis

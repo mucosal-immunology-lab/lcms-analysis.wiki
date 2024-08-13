@@ -20,6 +20,8 @@ MS-DIAL provides a pipeline for untargeted metabolomics. Here we will discuss th
     - [Exporting for downstream processing and analysis :outbox\_tray:](#exporting-for-downstream-processing-and-analysis-outbox_tray)
       - [Height table export :bar\_chart::page\_facing\_up:](#height-table-export-bar_chartpage_facing_up)
       - [Parameter export :hammer\_and\_wrench::outbox\_tray:](#parameter-export-hammer_and_wrenchoutbox_tray)
+  - [Next steps :arrow\_right:](#next-steps-arrow_right)
+  - [Rights](#rights)
 
 ## Requirements :warning:
 
@@ -291,3 +293,14 @@ Select the directory for export and leave all other options to their defaults. C
 To export the analysis parameters, open the green tab at the top-left of the screen with the new project icon, select `Save`, and then select the `Save parameter option`.
 
 <img src="./assets/step13_v5.png">
+
+## Next steps :arrow_right:
+
+Now that you have your height matrices (positive and negative ionisation modes), you can proceed to automated quality control steps, using [Peak Matrix Processing](./pmp-preprocessing).
+
+## Rights
+
+* Copyright (c) 2024 Respiratory Immunology lab, Monash University, Melbourne, Australia.
+* `pmp` package: Jankevics A, Lloyd GR, Weber RJM (2021). pmp: Peak Matrix Processing and signal batch correction for metabolomics datasets. R package version 1.4.0.
+* License: This pipeline is provided under the MIT license (See LICENSE.txt for details)
+* Authors: M. Macowan and C. Pattaroni

@@ -136,7 +136,7 @@ metab_stool_pmp <- pmp_preprocess(pos_df = metab_stool_data_pos,
 saveRDS(metab_stool_pmp, here::here('output', 'temp', 'metab_stool_pmp_temp.rds'))
 ```
 
-If you run the script here, you can skip down to the [principle component analysis](#principle-component-analysis-) step.
+If you run the script here, you can skip down to the [principle component analysis](#principle-component-analysis-chart_with_upwards_trend) step.
 
 ### Detailed steps :memo:
 

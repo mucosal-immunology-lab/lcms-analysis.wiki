@@ -136,6 +136,8 @@ metab_stool_pmp <- pmp_preprocess(pos_df = metab_stool_data_pos,
 saveRDS(metab_stool_pmp, here::here('output', 'temp', 'metab_stool_pmp_temp.rds'))
 ```
 
+If you run the script here, you can skip down to the [principle component analysis](#principle-component-analysis-) step.
+
 ### Detailed steps :memo:
 
 If you have a more complex setup, or would rather just do things manually to fine tune each step, we describe here the individual steps that the `pmp_process()` function is performing.
